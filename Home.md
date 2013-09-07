@@ -6,7 +6,7 @@ Are you looking for a way to draw in .Net? Here's yet another charting class lib
 
 ZedGraph is a set of classes, written in C#, for creating 2D line and bar graphs of arbitrary datasets. The classes provide a high degree of flexibility -- almost every aspect of the graph can be user-modified. At the same time, usage of the classes is kept simple by providing default values for all of the graph attributes. The classes include code for choosing appropriate scale ranges and step sizes based on the range of data values being plotted.
 
-ZedGraph also includes a UserControl interface, allowing drag and drop editing within the Visual Studio forms editor, plus access from other languages such as C++ and VB.   ZedGraph is licensed under the [LGPL](ZedGraph License).
+ZedGraph also includes a UserControl interface, allowing drag and drop editing within the Visual Studio forms editor, plus access from other languages such as C++ and VB.   ZedGraph is licensed under the [LGPL](wiki/ZedGraph License).
 
 ## Latest News
 
@@ -50,12 +50,12 @@ Or you can get the latest development version from [github](https://github.com/d
 This is the place to find examples, help, tips and techniques for the use of the ZedGraph charting library.
 
 
-[How Do I?](How Do I)
+[How Do I?](wiki/How Do I)
 
-[Sample Graphs](Sample Graphs)
+[Sample Graphs](wiki/Sample Graphs)
 
 ## links
-[ZedGraph Revision History Page](Revision History)
+[ZedGraph Revision History Page](wiki/Revision History)
 
 [ZedGraph Tutorial](http://codeproject.com/csharp/zedgraph.asp)
 
@@ -65,4 +65,4 @@ This is the place to find examples, help, tips and techniques for the use of the
 
 [Download ZedGraph](http://sourceforge.net/project/showfiles.php?group_id=114675)
 
-[LGPL License](LGPL License)
+[LGPL License](wiki/LGPL License)
