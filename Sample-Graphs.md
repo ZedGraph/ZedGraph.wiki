@@ -26,7 +26,7 @@ This section contains example charts generated with ZedGraph.  Each chart includ
 [[external_images/combo_150.gif]] [Special Charts](Special Charts)
 
 
-[[external_images/modified_initial_150.gif]](Charts from CodeProject Tutorial) [Charts from CodeProject Tutorial](Charts from CodeProject Tutorial)
+[[external_images/modified_initial_150.gif]] [Charts from CodeProject Tutorial](Charts from CodeProject Tutorial)
 
 
 
