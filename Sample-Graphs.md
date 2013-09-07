@@ -14,16 +14,16 @@ Go to the following pages for page for detailed instructions on using the sample
 This section contains example charts generated with ZedGraph.  Each chart includes sample source code required to create the graph.  If you click on the chart image, you'll just see a larger version of the image.  Click on the text to the right of the image (for example, "Line & Symbol Charts") to actually see the page of interest.
 
 
-[[external_images/filled_curve_150.gif]](Line & Symbol Charts) [Line & Symbol Charts](Line & Symbol Charts)
+[[external_images/filled_curve_150.gif]] [Line & Symbol Charts](Line & Symbol Charts)
 
 
-[[external_images/vertical_bars_labels_150.gif]](Bar Charts) [Bar Charts](Bar Charts)
+[[external_images/vertical_bars_labels_150.gif]] [Bar Charts](Bar Charts)
 
 
-[[external_images/pie_demo_150.gif]](Pie Charts) [Pie Charts](Pie Charts)
+[[external_images/pie_demo_150.gif]] [Pie Charts](Pie Charts)
 
 
-[[external_images/combo_150.gif]](Special Charts) [Special Charts](Special Charts)
+[[external_images/combo_150.gif]] [Special Charts](Special Charts)
 
 
 [[external_images/modified_initial_150.gif]](Charts from CodeProject Tutorial) [Charts from CodeProject Tutorial](Charts from CodeProject Tutorial)
