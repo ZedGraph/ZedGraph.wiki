@@ -2,3 +2,4 @@ This section is for tips and techniques for using ZedGraph as well as technical 
 
 # General ZedGraph Questions
 ***
+[What does 'Ordinal' Mean?](What does 'Ordinal' mean)
