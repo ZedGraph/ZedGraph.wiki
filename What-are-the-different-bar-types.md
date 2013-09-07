@@ -2,25 +2,25 @@
 
 ZedGraph provides for a variety of bar chart options, each of which can be horizontal or vertical, and plotted against [different types of axes](How is BarItem affected by AxisType).  There are three different fundamental bar types which are each classes derived from [CurveItem](http://zedgraph.sourceforge.net/documentation/html/T_ZedGraph_CurveItem.htm):
 
-[[baritem.png]][BarItem](http://zedgraph.sourceforge.net/documentation/html/T_ZedGraph_BarItem.htm)******
+[[baritem.png]][BarItem](http://zedgraph.sourceforge.net/documentation/html/T_ZedGraph_BarItem.htm)
 
-The basic bar type.  The bars extend from the zero line on the value axis in either the positive or negative direction.  These bars can be formatted in several ways (see the BarType described below).  The width of each bar is set according to available space, and depending on whether or not the base axis is an [ordinal](What does 'Ordinal' mean)type.
+The basic bar type.  The bars extend from the zero line on the value axis in either the positive or negative direction.  These bars can be formatted in several ways (see the BarType described below).  The width of each bar is set according to available space, and depending on whether or not the base axis is an [ordinal](What does 'Ordinal' mean) type.
 
 
 
-[[hilowbaritem.png]][HiLowBarItem](http://zedgraph.sourceforge.net/documentation/html/T_ZedGraph_HiLowBarItem.htm)******
+[[hilowbaritem.png]][HiLowBarItem](http://zedgraph.sourceforge.net/documentation/html/T_ZedGraph_HiLowBarItem.htm)
 
 Similar to a BarItem, but this bar type uses the Z value from the [PointPair](http://zedgraph.sourceforge.net/documentation/html/T_ZedGraph_PointPair.htm)to determine the base of the bar.  The width of the bars is set by the Size property in points (1/72nd inch).  This bar type does not employ the 'BarType' setting for the GraphPane, e.g., these bars do not cluster.
 
 
 
-[[errorbaritem.png]][ErrorBarItem](http://zedgraph.sourceforge.net/documentation/html/T_ZedGraph_ErrorBarItem.htm)******
+[[errorbaritem.png]][ErrorBarItem](http://zedgraph.sourceforge.net/documentation/html/T_ZedGraph_ErrorBarItem.htm)
 
 Similar to a HiLowBarItem (also uses the Z value to determine the bottom of the bar), except that the bar is rendered as a vertical line with an optional symbol at the top and bottom.  This bar type does not employ the 'BarType' setting for the GraphPane, e.g., these bars do not cluster.
 
 
 
-The [BarItem](http://zedgraph.sourceforge.net/documentation/html/T_ZedGraph_BarItem.htm)type bar can be rendered in a variety of formats, depending on the setting of [GraphPane.BarSettings.Type](http://zedgraph.sourceforge.net/documentation/html/P_ZedGraph_BarSettings_Type.htm)as follows:
+The [BarItem](http://zedgraph.sourceforge.net/documentation/html/T_ZedGraph_BarItem.htm) type bar can be rendered in a variety of formats, depending on the setting of [GraphPane.BarSettings.Type](http://zedgraph.sourceforge.net/documentation/html/P_ZedGraph_BarSettings_Type.htm) as follows:
 
 [[bartype_cluster.png]]
 
@@ -59,4 +59,3 @@ Each of the bar types can be arranged in vertical or horizontal format.  In ZedG
 ; [BarBase.X](http://zedgraph.sourceforge.net/documentation/html/P_ZedGraph_BarSettings_Base.htm): (default mode) Vertical bars where the X value determines the bar position and the Y value determines the height.  If [BarItem.IsY2Axis](http://zedgraph.sourceforge.net/documentation/html/P_ZedGraph_CurveItem_IsY2Axis.htm)is true, then the Y2 axis will determine the height.  The BarItem also has a [YAxisIndex](http://zedgraph.sourceforge.net/documentation/html/P_ZedGraph_CurveItem_YAxisIndex.htm)property so it is compatible with multiple Y/Y2 axes.
 ; [BarBase.Y](http://zedgraph.sourceforge.net/documentation/html/P_ZedGraph_BarSettings_Base.htm): Horizontal bars where the Y value determines the bar position and the X value determines the height.  The BarItem also has a [YAxisIndex](http://zedgraph.sourceforge.net/documentation/html/P_ZedGraph_CurveItem_YAxisIndex.htm)property so it is compatible with multiple Y/Y2 axes.
 ; [BarBase.Y2](http://zedgraph.sourceforge.net/documentation/html/P_ZedGraph_BarSettings_Base.htm): Horizontal bars where the Y2 value determines the bar position and the X value determines the height.  The BarItem also has a [YAxisIndex](http://zedgraph.sourceforge.net/documentation/html/P_ZedGraph_CurveItem_YAxisIndex.htm)property so it is compatible with multiple Y/Y2 axes.
-
