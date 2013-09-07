@@ -1,4 +1,3 @@
-
 [[combo400.png]]
 ## Welcome
 Welcome to the ZedGraph Wiki!
@@ -41,11 +40,11 @@ Merged Code.  Version 5.1.4 (.Net 2.0) and version 4.6.4 (.Net 1.1) now share mo
 
 ## Getting Started
 
-The best way to get started with ZedGraph is to just start coding! Virtually everything but the data arrays have default values, so you can generate a graph with just a few lines of code. To see it in action, check out the [http://codeproject.com/csharp/zedgraph.asp ZedGraph Tutorial] on CodeProject.
+The best way to get started with ZedGraph is to just start coding! Virtually everything but the data arrays have default values, so you can generate a graph with just a few lines of code. To see it in action, check out the [ZedGraph Tutorial](http://codeproject.com/csharp/zedgraph.asp) on CodeProject.
 
-You can download the latest release version from the [http://sourceforge.net/project/showfiles.php?group_id=114675 project downloads page].
+You can download the latest release version from the [project downloads page](http://sourceforge.net/project/showfiles.php?group_id=114675).
 
-Or you can get the latest development version from the [http://cvs.sourceforge.net/viewcvs.py/zedgraph/ CVS development tree].
+Or you can get the latest development version from [github](https://github.com/discomurray/ZedGraph).
 
 ## Reference Material
 This is the place to find examples, help, tips and techniques for the use of the ZedGraph charting library.
