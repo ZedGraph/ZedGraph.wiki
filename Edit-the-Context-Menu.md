@@ -1,4 +1,4 @@
-***NOTE: The code on this page is for ZedGraph version 5.***  You can view the code for [version 4.3 here](v4/Edit the Context Menu).
+***NOTE: The code on this page is for ZedGraph version 5.***  You can view the code for [version 4.3 here](Edit the Context Menu v4).
 
 
 Oftentimes there is a need to modify, remove, or add context menu items to customize the ZedGraphControl context menu.  This is handled by the [event](http://zedgraph.sourceforge.net/documentation/html/E_ZedGraph_ZedGraphControl_ContextMenuBuilder.htm ZedGraphControl.ContextMenuBuilder event) as described below.
