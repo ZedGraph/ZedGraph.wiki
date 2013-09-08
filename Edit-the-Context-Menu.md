@@ -1,7 +1,7 @@
 ***NOTE: The code on this page is for ZedGraph version 5.***  You can view the code for [version 4.3 here](Edit the Context Menu v4).
 
 
-Oftentimes there is a need to modify, remove, or add context menu items to customize the ZedGraphControl context menu.  This is handled by the [event](http://zedgraph.sourceforge.net/documentation/html/E_ZedGraph_ZedGraphControl_ContextMenuBuilder.htm ZedGraphControl.ContextMenuBuilder event) as described below.
+Oftentimes there is a need to modify, remove, or add context menu items to customize the ZedGraphControl context menu.  This is handled by the [ZedGraphControl.ContextMenuBuilder event](http://zedgraph.sourceforge.net/documentation/html/E_ZedGraph_ZedGraphControl_ContextMenuBuilder.htm ZedGraphControl.ContextMenuBuilder event) as described below.
 
 The context menu in the ZedGraphControl is built "on-the-fly" each time the user right clicks in the GraphPane area.  Just after the context menu is constructed, but before actually displaying the menu, ZedGraphControl will pass control to any subscribers to the [ContextMenuBuilder](http://zedgraph.sourceforge.net/documentation/html/E_ZedGraph_ZedGraphControl_ContextMenuBuilder.htm) event.  This gives you the opportunity to edit the menu before it gets displayed. A ContextMenuBuilder uses the [ContextMenuBuilderEventHandler](http://zedgraph.sourceforge.net/documentation/html/T_ZedGraph_ZedGraphControl_ContextMenuBuilderEventHandler.htm) delegate, which looks like this:
 
