@@ -50,19 +50,13 @@ Or you can get the latest development version from [github](https://github.com/d
 This is the place to find examples, help, tips and techniques for the use of the ZedGraph charting library.
 
 
-[How Do I?](wiki/How Do I)
-
-[Sample Graphs](wiki/Sample Graphs)
+* [How Do I?](wiki/How Do I)
+* [Sample Graphs](wiki/Sample Graphs)
 
 ## links
-[ZedGraph Revision History Page](wiki/Revision History)
-
-[ZedGraph Tutorial](http://codeproject.com/csharp/zedgraph.asp)
-
-[ZedGraph Online Documentation](http://zedgraph.sourceforge.net/documentation/default.html)
-
-[ZedGraph Forums](http://sourceforge.net/forum/?group_id=114675)
-
-[Download ZedGraph](http://sourceforge.net/project/showfiles.php?group_id=114675)
-
-[LGPL License](wiki/LGPL License)
+* [ZedGraph Revision History Page](wiki/Revision History)
+* [ZedGraph Tutorial](http://codeproject.com/csharp/zedgraph.asp)
+* [ZedGraph Online Documentation](http://zedgraph.sourceforge.net/documentation/default.html)
+* [ZedGraph Forums](http://sourceforge.net/forum/?group_id=114675)
+* [Download ZedGraph](http://sourceforge.net/project/showfiles.php?group_id=114675)
+* [LGPL License](wiki/LGPL License)
