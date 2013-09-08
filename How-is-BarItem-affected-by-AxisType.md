@@ -87,7 +87,7 @@ We can also disable the cluster format so that each bar is individually centered
 myPane.BarType = BarType.Overlay;
 ```
 
-[[Image:bar_linear_axis_x2_overlay.png|left]] ***AxisType.Linear + Red bar has new X + BarType.Overlay***
+[![](bar_linear_axis_x2_overlay.png)](bar_linear_axis_x2_overlay.png) ***AxisType.Linear + Red bar has new X + BarType.Overlay***
 
 Now all the bars are independently positioned, and centered on their actual X value.
 
@@ -126,7 +126,6 @@ In this case, the x values for the second and third bars are slightly shifted to
 [![](bar_text_axis_override.png)](bar_text_axis_override.png) ***AxisType.Text + IsOverrideOrdinal***
 
 Notice how the second cluster is shifted to the left and the third cluster is shifted to the right.  Also note that the bars are still in a clustered format.  Actually, the [IsOverrideOrdinal](http://zedgraph.sourceforge.net/documentation/html/P_ZedGraph_CurveItem_IsOverrideOrdinal.htm) mode makes the most sense for non-clustered bars, such as [BarType.Overlay](http://zedgraph.sourceforge.net/documentation/html/T_ZedGraph_BarType.htm).
-
 
 
 
