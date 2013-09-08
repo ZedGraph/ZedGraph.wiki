@@ -31,7 +31,7 @@ public void CreateGraph( GraphPane myPane )
 
 or for Visual Basic:
 
-```visualbasic
+```vb
 Private Sub CreateGraph(ByVal myPane As GraphPane)
 ```
 
