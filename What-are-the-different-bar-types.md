@@ -1,4 +1,4 @@
-## What are the different bar types?
+# What are the different bar types?
 
 ZedGraph provides for a variety of bar chart options, each of which can be horizontal or vertical, and plotted against [different types of axes](How is BarItem affected by AxisType).  There are three different fundamental bar types which are each classes derived from [CurveItem](http://zedgraph.sourceforge.net/documentation/html/T_ZedGraph_CurveItem.htm):
 
