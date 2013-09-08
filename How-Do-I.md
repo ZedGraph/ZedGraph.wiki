@@ -15,7 +15,7 @@ This section is for tips and techniques for using ZedGraph as well as technical 
 
 ## Web Control Questions
 * [What are ImageTag and RawImage render modes?](What are ImageTag and RawImage render modes)
-* [How do I bind a DataTable to ZedGraphWeb to have it plot the datapoints?](How do I bind a DataTable to ZedGraphWeb to have it plot the datapoints) (Needs to be answered.)
+* [How do I bind a DataTable to ZedGraphWeb to have it plot the datapoints?](How do I bind a DataTable to ZedGraphWeb to have it plot the datapoints)
 
 ## ZedGraphControl How-To's
 * [[Edit the Context Menu]]
