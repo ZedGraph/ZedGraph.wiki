@@ -25,7 +25,7 @@ This section contains example charts generated with ZedGraph.  Each chart includ
 
 These samples are setup to work specifically with the ZedGraphControl.  However, they can be easily adapted to work with the class library if you make a few simple changes.  First, instead of passing the ZedGraphControl, just pass the GraphPane (or MasterPane, as appropriate).  The top of the CreateGraph() method should look like this:
 
-```
+```csharp
 public void CreateGraph( GraphPane myPane )
 ```
 
