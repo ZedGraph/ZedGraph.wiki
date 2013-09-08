@@ -2,7 +2,7 @@
 
 ZedGraph provides for a variety of bar chart options, each of which can be horizontal or vertical, and plotted against [different types of axes](How is BarItem affected by AxisType).  There are three different fundamental bar types which are each classes derived from [CurveItem](http://zedgraph.sourceforge.net/documentation/html/T_ZedGraph_CurveItem.htm):
 
-[[200px-baritem.png]][***BarItem***](http://zedgraph.sourceforge.net/documentation/html/T_ZedGraph_BarItem.htm)
+[![200px-baritem.png](baritem.png)][***BarItem***](http://zedgraph.sourceforge.net/documentation/html/T_ZedGraph_BarItem.htm)
 
 The basic bar type.  The bars extend from the zero line on the value axis in either the positive or negative direction.  These bars can be formatted in several ways (see the BarType described below).  The width of each bar is set according to available space, and depending on whether or not the base axis is an [ordinal](What does 'Ordinal' mean) type.
 
