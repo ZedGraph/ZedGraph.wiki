@@ -37,14 +37,14 @@ Private Sub CreateGraph(ByVal myPane As GraphPane)
 
 At the end of the CreateGraph() method, there is a call to AxisChange() using the ZedGraphControl.  Change that call to this:
 
-```
+```csharp
 Graphics g = CreateGraphics();
 myPane.AxisChange( g );
 g.Dispose();
 ```
 
 or for Visual Basic:
-```
+```vb
 Dim g as Graphics = CreateGraphics()
 myPane.AxisChange( g )
 g.Dispose()
