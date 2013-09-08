@@ -10,9 +10,7 @@ The basic bar type.  The bars extend from the zero line on the value axis in eit
 
 [[hilowbaritem.png]][***HiLowBarItem***](http://zedgraph.sourceforge.net/documentation/html/T_ZedGraph_HiLowBarItem.htm)
 
-Similar to a BarItem, but this bar type uses the Z value from the [PointPair](http://zedgraph.sourceforge.net/documentation/html/T_ZedGraph_PointPair.htm)to determine the base of the bar.  The width of the bars is set by the Size property in points (1/72nd inch).  This bar type does not employ the 'BarType' setting for the GraphPane, e.g., these bars do not cluster.
-
-
+Similar to a BarItem, but this bar type uses the Z value from the [PointPair](http://zedgraph.sourceforge.net/documentation/html/T_ZedGraph_PointPair.htm) to determine the base of the bar.  The width of the bars is set by the Size property in points (1/72nd inch).  This bar type does not employ the 'BarType' setting for the GraphPane, e.g., these bars do not cluster.
 
 [[errorbaritem.png]][***ErrorBarItem***](http://zedgraph.sourceforge.net/documentation/html/T_ZedGraph_ErrorBarItem.htm)
 
@@ -47,7 +45,7 @@ This is similar to BarType.Stack, except that the bars are stacked proportionate
 
 This is a clustered bar chart that also uses the Z values from the PointPairs to determine the base of the bars.
 
-Note that [BarItem](http://zedgraph.sourceforge.net/documentation/html/T_ZedGraph_BarItem.htm)is the only bar that uses the [GraphPane.BarSettings.Type](http://zedgraph.sourceforge.net/documentation/html/P_ZedGraph_BarSettings_Type.htm) property.
+Note that [BarItem](http://zedgraph.sourceforge.net/documentation/html/T_ZedGraph_BarItem.htm) is the only bar that uses the [GraphPane.BarSettings.Type](http://zedgraph.sourceforge.net/documentation/html/P_ZedGraph_BarSettings_Type.htm) property.
 
 Each of the bar types can be arranged in vertical or horizontal format. In ZedGraph terminology, the axis that determines the bar height (Y axis for vertical bars) is called the value axis, and the axis that determines the bar position (X axis for vertical bars) is called the base axis.  Bars are vertical by default, but the setting is controlled with the [GraphPane.BarSettings.Base](http://zedgraph.sourceforge.net/documentation/html/P_ZedGraph_BarSettings_Base.htm) property as follows:
 
