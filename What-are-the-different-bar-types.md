@@ -19,7 +19,7 @@ Similar to a HiLowBarItem (also uses the Z value to determine the bottom of the 
 
 The [BarItem](http://zedgraph.sourceforge.net/documentation/html/T_ZedGraph_BarItem.htm) type bar can be rendered in a variety of formats, depending on the setting of [GraphPane.BarSettings.Type](http://zedgraph.sourceforge.net/documentation/html/P_ZedGraph_BarSettings_Type.htm) as follows:
 
-[[200px-bartype_cluster.png]]
+[![](200px-bartype_cluster.png)](bartype_cluster.png)
 [BarType.Cluster](http://zedgraph.sourceforge.net/documentation/html/T_ZedGraph_BarType.htm)
 
 This is the default mode, in which the bars are drawn clustered together around each base data value.  For example, if you have three BarItem's on the same chart, there will be three bars in each cluster at each data point (this assumes the base values are the same, or the base axis is an ordinal type).
