@@ -4,7 +4,7 @@ Go to the following pages for page for detailed instructions on using the sample
 
 ***Special Note:  We are currently in the process of updating the wiki to reflect samples designed for version 5.0 of ZedGraph (released June 24th).***  However, in the meantime there will be some version 4.3 samples and some version 5.0 samples.  Ultimately, we hope to maintain both for awhile so ZedGraph remains accessible to those that are limited to .NET 1.1.
 
-* [[CSharp Reference Code for Sample Charts]]
+* [CSharp Reference Code for Sample Charts](https://github.com/discomurray/ZedGraph/tree/master/demo)
 * [[Visual Basic Reference Code for Sample Charts]]
 
 ## Sample Charts
