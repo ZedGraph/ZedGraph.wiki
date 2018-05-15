@@ -1,26 +1,26 @@
 ***NOTE: The code on this page is for ZedGraph version 5.***  You can view the code for [version 4.3 here](Edit the Context Menu v4).
 
-
-Oftentimes there is a need to modify, remove, or add context menu items to customize the ZedGraphControl context menu.  This is handled by the [ZedGraphControl.ContextMenuBuilder event](http://zedgraph.sourceforge.net/documentation/html/E_ZedGraph_ZedGraphControl_ContextMenuBuilder.htm ZedGraphControl.ContextMenuBuilder event) as described below.
+Oftentimes there is a need to modify, remove, or add context menu items to customize the ZedGraphControl context menu.  This is handled by the [`ZedGraphControl.ContextMenuBuilder` event](http://zedgraph.sourceforge.net/documentation/html/E_ZedGraph_ZedGraphControl_ContextMenuBuilder.htm) as described below.
 
 The context menu in the ZedGraphControl is built "on-the-fly" each time the user right clicks in the GraphPane area.  Just after the context menu is constructed, but before actually displaying the menu, ZedGraphControl will pass control to any subscribers to the [ContextMenuBuilder](http://zedgraph.sourceforge.net/documentation/html/E_ZedGraph_ZedGraphControl_ContextMenuBuilder.htm) event.  This gives you the opportunity to edit the menu before it gets displayed. A ContextMenuBuilder uses the [ContextMenuBuilderEventHandler](http://zedgraph.sourceforge.net/documentation/html/T_ZedGraph_ZedGraphControl_ContextMenuBuilderEventHandler.htm) delegate, which looks like this:
 
 ```csharp
 public delegate void ContextMenuBuilderEventHandler(
-                                                    ZedGraphControl control,
-                                                    ContextMenuStrip menuStrip,
-                                                    Point mousePt,
-                                                    ZedGraphControl.ContextMenuObjectState objState);
+    ZedGraphControl control,
+    ContextMenuStrip menuStrip,
+    Point mousePt,
+    ZedGraphControl.ContextMenuObjectState objState);
 ```
 
-* control : A reference to the ZedGraphControl instance in which the menu will be displayed
-* menuStrip : A reference to the already-constructed ContextMenuStrip class instance
-* mousePt : A Point structure indicating the mouse location at the time the context menu was activated (typically, where the right-click action occurred)
+* `control` : A reference to the ZedGraphControl instance in which the menu will be displayed
+* `menuStrip` : A reference to the already-constructed ContextMenuStrip class instance
+* `mousePt` : A Point structure indicating the mouse location at the time the context menu was activated (typically, where the right-click action occurred)
 
 To edit the context menu, first subscribe to the ContextMenuBuilder event.  You can do this in the Forms designer in Visual Studio by right clicking on the ZedGraphControl in the form, select "properties", click the little yellow "lightning bolt" to get a list of events, click in the empty box to the right of ContextMenuBuilder, and hit enter.  This will add ContextMenuEventHandler template to your code.  If you are not using the designer, you can just add the following event to your code at the same point where you first construct the graph (typically in the Form_Load method):
 
 ```csharp
-zedGraphControl1.ContextMenuBuilder += new ZedGraphControl.ContextMenuBuilderEventHandler(MyContextMenuBuilder);
+zedGraphControl1.ContextMenuBuilder += 
+    new ZedGraphControl.ContextMenuBuilderEventHandler(MyContextMenuBuilder);
 ```
 
 Note that the above assumes that the name of your ZedGraphControl is 'zedGraphControl1'.
@@ -32,7 +32,9 @@ Next, either edit the template provided by the Forms designer, or add a template
 This code removes the menuitem "Set Scale to Default" from the context menu.  If you just want to disable the item instead of removing it, comment out the "MenuItems.Remove" method call, and uncomment the "item.Enabled = false" statement.
 
 ```csharp
-private void MyContextMenuBuilder(ZedGraphControl control, ContextMenuStrip menuStrip, Point mousePt,ZedGraphControl.ContextMenuObjectState objState)
+private void MyContextMenuBuilder(
+    ZedGraphControl control, ContextMenuStrip menuStrip, 
+    Point mousePt,ZedGraphControl.ContextMenuObjectState objState)
 {
    foreach( ToolStripMenuItem item in menuStrip.Items )
    {
@@ -49,7 +51,7 @@ private void MyContextMenuBuilder(ZedGraphControl control, ContextMenuStrip menu
 }
 ```
 
-The item.Tag information was added ***after*** ZedGraph release version 4.3.  This Tag information is actually the stringID information used internally to identify the localized strings to accomodate multiple languages.  The following stringID's are used:
+The item.Tag information was added ***after*** ZedGraph release version 4.3.  This Tag information is actually the stringID information used internally to identify the localized strings to accommodate multiple languages.  The following stringID's are used:
 
 StringID | Menu Item
 --- | ---
@@ -68,7 +70,9 @@ unzoom | Un-Zoom, Un-Pan, Undo Scroll
 To add a brand new item to the context menu, your code would look something like this:
 
 ```csharp
-private void MyContextMenuBuilder( ZedGraphControl control, ContextMenuStrip menuStrip, Point mousePt,ZedGraphControl.ContextMenuObjectState objState )
+private void MyContextMenuBuilder( 
+    ZedGraphControl control, ContextMenuStrip menuStrip, 
+    Point mousePt,ZedGraphControl.ContextMenuObjectState objState )
 {   
    // create a new menu item
    ToolStripMenuItem item = new ToolStripMenuItem();
